@@ -2,6 +2,10 @@
 
 Galería web interactiva de fotografías de gatitos, personalizada con el perfil de Greta. Este proyecto parte de la propuesta Around de Tripleten y adapta su contenido a una colección de fotos felinas.
 
+## Vista previa
+
+![Vista previa de la galería web](./images/readme-galeria-captura.png)
+
 ## Funcionalidades
 
 - Mostrar y editar el perfil.
